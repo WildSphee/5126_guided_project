@@ -11,5 +11,5 @@ CLAUDE.md
 .claude/
 .specify/
 specs/
-data/raw/*.csv
-data/processed/*.csv
+# data/raw/*.csv
+# data/processed/*.csv

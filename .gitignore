@@ -1,3 +1,15 @@
 .env
-venv
+venv/
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+poetry.toml
+CLAUDE.md
+.claude/
+.specify/
+specs/
+data/raw/*.csv
+data/processed/*.csv
